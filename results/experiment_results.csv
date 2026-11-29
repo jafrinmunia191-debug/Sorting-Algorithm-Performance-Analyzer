@@ -1,0 +1,16 @@
+Input_Size,Input_Type,Algorithm,Execution_Time_ms,Comparisons,Swaps,Writes,,Note
+100,Random,Quick Sort,0.0000,587,310,620,,Execution times are recorded exactly as provided.
+100,Random,Merge Sort,1.4100,525,0,672,,
+100,Random,Heap Sort,0.0000,1024,582,1164,,
+1000,Random,Quick Sort,4.5330,11490,5842,11684,,
+1000,Random,Merge Sort,7.4740,8726,0,9976,,
+1000,Random,Heap Sort,4.0370,16834,9071,18142,,
+5000,Random,Quick Sort,18.9240,71265,33195,66390,,
+5000,Random,Merge Sort,32.2590,55217,0,61808,,
+5000,Random,Heap Sort,31.3550,107600,57062,114124,,
+5000,Sorted,Quick Sort,14.7830,71493,4986,9972,,
+5000,Sorted,Merge Sort,45.9420,32004,0,61808,,
+5000,Sorted,Heap Sort,33.4510,112126,60932,121864,,
+10000,Reverse,Quick Sort,46.8700,155564,56860,113720,,
+10000,Reverse,Merge Sort,93.4850,64608,0,133616,,
+10000,Reverse,Heap Sort,57.7590,226682,116696,233392,,
